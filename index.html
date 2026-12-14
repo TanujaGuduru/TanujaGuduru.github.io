@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guduru Lakshmi Tanuja · AI Engineer (Voice Agents, RAG, LangGraph)</title>
+<meta name="description" content="AI Engineer with 4+ years of experience building voice AI agents, RAG and agentic LLM systems with LangGraph, FastAPI and React. Open to AI Engineer roles.">
+<meta property="og:title" content="Guduru Lakshmi Tanuja · AI Engineer">
+<meta property="og:description" content="Voice AI agents, RAG and agentic LLM systems, shipped end to end. Open to AI Engineer roles.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tanujaguduru.github.io/">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.dataset.theme = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Guduru Lakshmi Tanuja","jobTitle":"AI Engineer","url":"https://tanujaguduru.github.io/","email":"mailto:lakshmitanuja2002@gmail.com","sameAs":["https://github.com/TanujaGuduru"],"knowsAbout":["Voice AI agents","Retrieval-augmented generation","LangGraph","LLM evaluation","FastAPI","React"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="Home"><span class="logo">GT</span><span>Lakshmi Tanuja</span></a>
+    <nav aria-label="Sections">
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#ask">Ask my profile</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle light or dark theme" title="Toggle theme">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+      </button>
+      <a class="btn btn-primary btn-sm" href="#contact">Hire me</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="pill"><span class="dot"></span> Open to AI Engineer roles · full-time, contract or freelance</p>
+      <h1>Guduru Lakshmi Tanuja</h1>
+      <p class="lead">AI Engineer building <strong>voice agents</strong>, <strong>RAG</strong> and <strong>agentic LLM systems</strong>, from the prompt to production.</p>
+      <p class="sub">4+ years of full-stack engineering, now focused on LLM products that are grounded in real documents, measured with evaluation sets, and safe to put in front of customers: they cite sources, refuse when unsure, and hand off to a human.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#contact">Hire me / Get in touch</a>
+        <a class="btn" href="#projects">See AI projects</a>
+        <a class="btn btn-ghost" href="assets/Guduru_Lakshmi_Tanuja_Resume.pdf" download>Download resume (PDF)</a>
+      </div>
+      <ul class="stats" aria-label="Highlights">
+        <li><b>4+</b><span>years building production software</span></li>
+        <li><b>3×</b><span>Best IT Developer of the Year (2023–25)</span></li>
+        <li><b>4</b><span>open-source LLM projects with evals &amp; CI</span></li>
+        <li><b>7</b><span>cloud &amp; framework certifications</span></li>
+      </ul>
+    </div>
+
+    <!-- animated agent trace -->
+    <div class="trace card" aria-label="Animated example of an AI support agent answering a question">
+      <div class="trace-head">
+        <span class="dots"><i></i><i></i><i></i></span>
+        <span class="mono">voice-rag-support-agent · live trace</span>
+      </div>
+      <div class="trace-q"><span class="who">Caller</span><span id="traceQ">“Why is my bill higher this month?”</span></div>
+      <ol class="steps" id="traceSteps">
+        <li data-k="understand"><span class="node">understand</span><span class="info">intent = billing_question</span></li>
+        <li data-k="retrieve"><span class="node">retrieve</span><span class="info">4 chunks · billing_policy.md</span></li>
+        <li data-k="grade"><span class="node">grade</span><span class="info">relevance 0.82 ≥ 0.55 ✓</span></li>
+        <li data-k="generate"><span class="node">generate</span><span class="info">answer + 2 citations</span></li>
+        <li data-k="speak"><span class="node">speak</span><span class="info">ElevenLabs text-to-speech</span></li>
+      </ol>
+      <div class="trace-a"><span class="who ai">Agent</span><span id="traceA">“Your plan's promotional discount ended on the 1st, so the regular rate now applies [billing_policy §3].”</span></div>
+      <p class="trace-foot mono">LangGraph · RAG · confidence-based human handoff</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills" class="section">
+  <div class="wrap">
+    <p class="eyebrow">What I bring</p>
+    <h2>AI engineering skills</h2>
+    <div class="skill-grid">
+      <article class="card skill">
+        <div class="ico">🧠</div>
+        <h3>Agentic AI &amp; RAG</h3>
+        <p>Multi-step agents in LangGraph: routing, retrieval grading, query rewriting, map-reduce with <code>Send</code>, reflection loops, human handoff.</p>
+        <ul class="tags"><li>LangGraph</li><li>LangChain</li><li>Hybrid search (BM25 + vector)</li><li>RRF</li><li>ChromaDB</li><li>pgvector</li><li>Embeddings</li></ul>
+      </article>
+      <article class="card skill">
+        <div class="ico">🎙️</div>
+        <h3>Voice AI agents</h3>
+        <p>Inbound and outbound AI calling in production: campaigns, scheduling, transcription, sentiment, summaries and escalation.</p>
+        <ul class="tags"><li>ElevenLabs</li><li>Whisper STT</li><li>Twilio</li><li>Web Speech API</li><li>Conversational flows</li></ul>
+      </article>
+      <article class="card skill">
+        <div class="ico">🛡️</div>
+        <h3>LLM quality &amp; safety</h3>
+        <p>Evaluation sets with LLM-as-judge, groundedness checks, clause-level citations, refusals, prompt-injection guards and PII masking.</p>
+        <ul class="tags"><li>Evals</li><li>Guardrails</li><li>Prompt engineering</li><li>Groq · OpenAI · Claude · Ollama</li></ul>
+      </article>
+      <article class="card skill">
+        <div class="ico">⚙️</div>
+        <h3>Full stack &amp; cloud</h3>
+        <p>The systems around the model: APIs, dashboards, databases, containers and CI/CD, from requirements to production support.</p>
+        <ul class="tags"><li>Python · FastAPI</li><li>React · TypeScript</li><li>PostgreSQL · MySQL</li><li>Docker · Kubernetes</li><li>AWS · Azure</li><li>GitHub Actions</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects" class="section alt">
+  <div class="wrap">
+    <p class="eyebrow">Open source · code, tests, evals and Docker on GitHub</p>
+    <h2>Featured AI projects</h2>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button class="chip active" data-f="all" aria-pressed="true">All</button>
+      <button class="chip" data-f="rag" aria-pressed="false">RAG</button>
+      <button class="chip" data-f="agents" aria-pressed="false">Multi-agent</button>
+      <button class="chip" data-f="voice" aria-pressed="false">Voice</button>
+      <button class="chip" data-f="bfsi" aria-pressed="false">BFSI</button>
+    </div>
+
+    <div class="proj-grid">
+      <article class="card proj" data-tags="rag voice agents">
+        <div class="proj-top"><span class="emoji">🎙️</span><span class="badge">Flagship</span></div>
+        <h3>Voice RAG Support Agent</h3>
+        <p>A caller asks a question; the agent answers by voice from the company's own documents, and hands off to a human when it isn't confident.</p>
+        <div class="flow mono"><span>understand</span>→<span>retrieve</span>→<span>grade</span>→<span>rewrite?</span>→<span>answer</span>→<span>handoff?</span></div>
+        <ul class="points">
+          <li>LangGraph flow with a confidence threshold and retrieval-rewrite loop</li>
+          <li>ElevenLabs TTS, Whisper STT, optional Twilio phone line</li>
+          <li>React dashboard: live call, transcripts and the sources behind every answer</li>
+        </ul>
+        <ul class="tags"><li>LangGraph</li><li>FastAPI</li><li>ChromaDB</li><li>ElevenLabs</li><li>React</li><li>Docker</li></ul>
+        <a class="link" href="https://github.com/TanujaGuduru/voice-rag-support-agent" target="_blank" rel="noopener">View code on GitHub →</a>
+      </article>
+
+      <article class="card proj" data-tags="rag bfsi">
+        <div class="proj-top"><span class="emoji">🏦</span><span class="badge">Regulated domain</span></div>
+        <h3>Loan &amp; Policy Document Assistant</h3>
+        <p>Ask “What's the prepayment penalty?” and get the answer with the exact clause cited, or a refusal if the documents don't say.</p>
+        <div class="flow mono"><span>guard</span>→<span>retrieve</span>→<span>grade</span>→<span>generate</span>→<span>verify</span>→<span>answer | refuse</span></div>
+        <ul class="points">
+          <li>Clause-aware chunking; hybrid BM25 + vector search fused with RRF</li>
+          <li>Quote verification + groundedness check before any answer is shown</li>
+          <li>PII masking (PAN, Aadhaar, cards), audit log, Chroma or Postgres pgvector</li>
+        </ul>
+        <ul class="tags"><li>RAG</li><li>Guardrails</li><li>pgvector</li><li>FastAPI</li><li>React</li></ul>
+        <a class="link" href="https://github.com/TanujaGuduru/bfsi-document-assistant" target="_blank" rel="noopener">View code on GitHub →</a>
+      </article>
+
+      <article class="card proj" data-tags="agents rag">
+        <div class="proj-top"><span class="emoji">✦</span><span class="badge">Multi-agent</span></div>
+        <h3>Job Application Agents</h3>
+        <p>Agents read a job description, retrieve matching experience from a resume, then draft tailored bullets and a cover note, checked by a critic.</p>
+        <div class="flow mono"><span>analyst</span>→<span>matcher × N</span>→<span>aggregate</span>→<span>writer ⇄ critic</span></div>
+        <ul class="points">
+          <li>Parallel map-reduce with LangGraph <code>Send</code></li>
+          <li>Writer–critic reflection loop with a revision budget</li>
+          <li>Code-level check that blocks invented metrics in generated bullets</li>
+        </ul>
+        <ul class="tags"><li>LangGraph</li><li>Multi-agent</li><li>RAG</li><li>FastAPI</li><li>React</li></ul>
+        <a class="link" href="https://github.com/TanujaGuduru/job-application-agents" target="_blank" rel="noopener">View code on GitHub →</a>
+      </article>
+
+      <article class="card proj" data-tags="rag agents">
+        <div class="proj-top"><span class="emoji">📊</span><span class="badge">Analytics</span></div>
+        <h3>Customer Feedback Insights</h3>
+        <p>“Why are customers in Vijayawada unhappy this month?” answered with real numbers from SQL plus themes and quotes from the feedback.</p>
+        <div class="flow mono"><span>parse</span>→<span>SQL stats</span>→<span>retrieve</span>→<span>analyze</span>→<span>validate numbers</span></div>
+        <ul class="points">
+          <li>Numbers always come from SQL, never from the LLM; a validator checks them</li>
+          <li>Period-over-period comparison, sentiment and cited source feedback</li>
+          <li>Dashboard with accessible charts and a feedback explorer</li>
+        </ul>
+        <ul class="tags"><li>RAG</li><li>Text-to-filters</li><li>SQLite</li><li>LangGraph</li><li>React</li></ul>
+        <a class="link" href="https://github.com/TanujaGuduru/feedback-insights-rag" target="_blank" rel="noopener">View code on GitHub →</a>
+      </article>
+    </div>
+
+    <div class="every card">
+      <h3>Every project ships with</h3>
+      <ul>
+        <li><b>Evaluation set</b> + accuracy scoring (LLM-as-judge)</li>
+        <li><b>Docker</b> one-command run</li>
+        <li><b>CI</b> on GitHub Actions</li>
+        <li><b>Offline tests</b> that need no API key</li>
+        <li><b>Pluggable LLM</b>: Groq, OpenAI, Claude, Ollama</li>
+        <li><b>README</b> with architecture diagrams &amp; design trade-offs</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience" class="section">
+  <div class="wrap">
+    <p class="eyebrow">Production work</p>
+    <h2>Experience</h2>
+    <ol class="timeline">
+      <li class="card">
+        <div class="t-head">
+          <div><h3>AI Engineer / Full Stack AI Engineer</h3><p class="org">Pilloo AI · India</p></div>
+          <span class="when">Mar 2026 – Present</span>
+        </div>
+        <ul class="points">
+          <li>Build AI voice-agent workflows for inbound and outbound calling: campaigns, scheduled calls, call history, outcomes and analytics.</li>
+          <li>Voice billing assistant: customer identification, billing help, credit-limit checks and eWay-bill applicability.</li>
+          <li>AI feedback management: automated calling, feedback collection, transcription, sentiment analysis, summaries and escalation.</li>
+          <li>Prompt engineering and conversational-flow optimisation; end-to-end testing of AI workflows.</li>
+          <li>React + TypeScript + Tailwind admin dashboards and FastAPI + MySQL services.</li>
+        </ul>
+        <ul class="tags"><li>Voice AI</li><li>LLMs</li><li>FastAPI</li><li>React</li><li>MySQL</li></ul>
+      </li>
+      <li class="card">
+        <div class="t-head">
+          <div><h3>Full Stack Web Developer</h3><p class="org">Godavari Krishna Co-operative Society · Vijayawada</p></div>
+          <span class="when">Mar 2022 – Feb 2026</span>
+        </div>
+        <ul class="points">
+          <li><b>Loan Management System</b>: loan tracking, credit assessment, repayments and external credit-check APIs (Angular, Spring Boot, PostgreSQL, AWS RDS).</li>
+          <li><b>Gold Loans Portal</b>: applications, payments and notifications, deployed on Docker + Kubernetes on Azure.</li>
+          <li>Exam management and candidate management systems; REST APIs, schema design and SQL optimisation.</li>
+          <li>CI/CD with Jenkins; deployments on AWS; code reviews and production support.</li>
+          <li>Awarded <b>Best IT Developer of the Year</b> in 2023, 2024 and 2025.</li>
+        </ul>
+        <ul class="tags"><li>BFSI</li><li>Spring Boot</li><li>React</li><li>Node.js</li><li>AWS</li><li>Kubernetes</li></ul>
+      </li>
+    </ol>
+
+    <div class="two-col">
+      <div class="card">
+        <h3>Certifications</h3>
+        <ul class="plain">
+          <li>Google Professional Cloud Developer</li>
+          <li>Microsoft Certified: Azure Data Fundamentals</li>
+          <li>Google Cloud Computing Foundations: Data, ML &amp; AI in Google Cloud</li>
+          <li>Google Cloud Computing Foundations: Infrastructure in Google Cloud</li>
+          <li>Google Cloud Computing Foundations: Networking &amp; Security</li>
+          <li>AWS Academy Graduate: Cloud Foundations</li>
+          <li>Spring Framework Certification</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Education &amp; awards</h3>
+        <ul class="plain">
+          <li><b>B.Tech, Computer Science</b>: DVR &amp; Dr. HS MIC College of Technology (2023)</li>
+          <li>🏆 <b>Best IT Developer of the Year</b>: 2023, 2024, 2025</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ASK MY PROFILE ============ -->
+<section id="ask" class="section alt">
+  <div class="wrap ask-grid">
+    <div>
+      <p class="eyebrow">Try it</p>
+      <h2>Ask my profile</h2>
+      <p class="sub">A tiny retrieval demo that runs entirely in your browser: BM25 ranking over facts from my resume and projects, returning the best matches with their sources. No LLM and no data leaves the page. It's the “R” in RAG.</p>
+      <div class="suggest" id="suggest">
+        <button class="chip">Voice agent experience?</button>
+        <button class="chip">Experience with RAG and evals?</button>
+        <button class="chip">BFSI or banking domain?</button>
+        <button class="chip">Which cloud platforms?</button>
+        <button class="chip">Available to hire?</button>
+      </div>
+    </div>
+    <div class="card ask-box">
+      <form id="askForm" autocomplete="off">
+        <label for="askInput" class="sr">Question</label>
+        <input id="askInput" placeholder="e.g. LangGraph experience?" maxlength="200">
+        <button class="btn btn-primary" type="submit">Ask</button>
+      </form>
+      <div id="askOut" aria-live="polite" class="ask-out"><p class="muted">Results appear here, ranked by relevance.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="section">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="eyebrow">Let's work together</p>
+      <h2>Hire me or get in touch</h2>
+      <p class="sub">Hiring for an AI Engineer, GenAI, LLM or Forward Deployed Engineer role? Send a note and I'll get back to you soon.</p>
+      <ul class="contact-list">
+        <li><span>Email</span><a href="mailto:lakshmitanuja2002@gmail.com">lakshmitanuja2002@gmail.com</a><button class="copy" data-copy="lakshmitanuja2002@gmail.com" type="button">Copy</button></li>
+        <li><span>GitHub</span><a href="https://github.com/TanujaGuduru" target="_blank" rel="noopener">github.com/TanujaGuduru</a></li>
+        <li><span>Resume</span><a href="assets/Guduru_Lakshmi_Tanuja_Resume.pdf" download>Download PDF</a></li>
+      </ul>
+    </div>
+    <form class="card contact-form" id="contactForm" novalidate>
+      <div class="row">
+        <label>Your name<input name="name" required maxlength="100"></label>
+        <label>Work email<input name="email" type="email" required maxlength="150"></label>
+      </div>
+      <div class="row">
+        <label>Company<input name="company" maxlength="120"></label>
+        <label>Opportunity
+          <select name="type">
+            <option>Full-time role</option>
+            <option>Contract</option>
+            <option>Freelance project</option>
+            <option>Just saying hi</option>
+          </select>
+        </label>
+      </div>
+      <label>Message<textarea name="message" rows="5" required maxlength="3000" placeholder="Role, team, location / remote, and a link to the job description"></textarea></label>
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn btn-primary" type="submit">Send message</button>
+      <p class="form-status" id="formStatus" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap foot-inner">
+    <span>© <span id="yr"></span> Guduru Lakshmi Tanuja</span>
+    <span class="muted">Hand-built HTML, CSS &amp; JS · hosted on GitHub Pages</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
