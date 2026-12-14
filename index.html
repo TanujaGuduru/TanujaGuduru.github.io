@@ -22,6 +22,8 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <header class="nav" id="top">
   <div class="wrap nav-inner">
@@ -30,7 +32,8 @@
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
-      <a href="#ask">Ask my profile</a>
+      <a href="#ask">Ask me</a>
+      <a href="#match">Job match</a>
     </nav>
     <div class="nav-actions">
       <button class="icon-btn" id="themeBtn" aria-label="Toggle light or dark theme" title="Toggle theme">
@@ -48,7 +51,7 @@
     <div>
       <p class="pill"><span class="dot"></span> Open to AI Engineer roles · full-time, contract or freelance</p>
       <h1>Guduru Lakshmi Tanuja</h1>
-      <p class="lead">AI Engineer building <strong>voice agents</strong>, <strong>RAG</strong> and <strong>agentic LLM systems</strong>, from the prompt to production.</p>
+      <p class="lead">AI Engineer building <span class="typed-wrap"><strong id="typed">voice AI agents</strong><span class="caret" aria-hidden="true"></span></span><br class="br-lg"> from the prompt to production.</p>
       <p class="sub">4+ years of full-stack engineering, now focused on LLM products that are grounded in real documents, measured with evaluation sets, and safe to put in front of customers: they cite sources, refuse when unsure, and hand off to a human.</p>
       <div class="cta">
         <a class="btn btn-primary" href="#contact">Hire me / Get in touch</a>
@@ -56,10 +59,10 @@
         <a class="btn btn-ghost" href="assets/Guduru_Lakshmi_Tanuja_Resume.pdf" download>Download resume (PDF)</a>
       </div>
       <ul class="stats" aria-label="Highlights">
-        <li><b>4+</b><span>years building production software</span></li>
-        <li><b>3×</b><span>Best IT Developer of the Year (2023–25)</span></li>
-        <li><b>4</b><span>open-source LLM projects with evals &amp; CI</span></li>
-        <li><b>7</b><span>cloud &amp; framework certifications</span></li>
+        <li><b data-count="4" data-suffix="+">4+</b><span>years building production software</span></li>
+        <li><b data-count="3" data-suffix="×">3×</b><span>Best IT Developer of the Year (2023–25)</span></li>
+        <li><b data-count="4">4</b><span>open-source LLM projects with evals &amp; CI</span></li>
+        <li><b data-count="7">7</b><span>cloud &amp; framework certifications</span></li>
       </ul>
     </div>
 
@@ -68,6 +71,13 @@
       <div class="trace-head">
         <span class="dots"><i></i><i></i><i></i></span>
         <span class="mono">voice-rag-support-agent · live trace</span>
+        <button class="trace-ctl" id="tracePause" type="button" aria-label="Pause animation">❚❚</button>
+      </div>
+      <div class="trace-pick" role="group" aria-label="Pick a caller question">
+        <span>Try a call:</span>
+        <button class="chip sm active" data-s="0" type="button">💳 Billing question</button>
+        <button class="chip sm" data-s="1" type="button">🙋 Needs a human</button>
+        <button class="chip sm" data-s="2" type="button">🚫 Off-topic</button>
       </div>
       <div class="trace-q"><span class="who">Caller</span><span id="traceQ">“Why is my bill higher this month?”</span></div>
       <ol class="steps" id="traceSteps">
@@ -94,24 +104,28 @@
         <h3>Agentic AI &amp; RAG</h3>
         <p>Multi-step agents in LangGraph: routing, retrieval grading, query rewriting, map-reduce with <code>Send</code>, reflection loops, human handoff.</p>
         <ul class="tags"><li>LangGraph</li><li>LangChain</li><li>Hybrid search (BM25 + vector)</li><li>RRF</li><li>ChromaDB</li><li>pgvector</li><li>Embeddings</li></ul>
+        <button class="skill-go" data-go="agents" type="button">See agentic projects →</button>
       </article>
       <article class="card skill">
         <div class="ico">🎙️</div>
         <h3>Voice AI agents</h3>
         <p>Inbound and outbound AI calling in production: campaigns, scheduling, transcription, sentiment, summaries and escalation.</p>
         <ul class="tags"><li>ElevenLabs</li><li>Whisper STT</li><li>Twilio</li><li>Web Speech API</li><li>Conversational flows</li></ul>
+        <button class="skill-go" data-go="voice" type="button">See voice projects →</button>
       </article>
       <article class="card skill">
         <div class="ico">🛡️</div>
         <h3>LLM quality &amp; safety</h3>
         <p>Evaluation sets with LLM-as-judge, groundedness checks, clause-level citations, refusals, prompt-injection guards and PII masking.</p>
         <ul class="tags"><li>Evals</li><li>Guardrails</li><li>Prompt engineering</li><li>Groq · OpenAI · Claude · Ollama</li></ul>
+        <button class="skill-go" data-go="bfsi" type="button">See guardrails in action →</button>
       </article>
       <article class="card skill">
         <div class="ico">⚙️</div>
         <h3>Full stack &amp; cloud</h3>
         <p>The systems around the model: APIs, dashboards, databases, containers and CI/CD, from requirements to production support.</p>
         <ul class="tags"><li>Python · FastAPI</li><li>React · TypeScript</li><li>PostgreSQL · MySQL</li><li>Docker · Kubernetes</li><li>AWS · Azure</li><li>GitHub Actions</li></ul>
+        <button class="skill-go" data-go="all" type="button">See all projects →</button>
       </article>
     </div>
   </div>
@@ -142,7 +156,7 @@
           <li>React dashboard: live call, transcripts and the sources behind every answer</li>
         </ul>
         <ul class="tags"><li>LangGraph</li><li>FastAPI</li><li>ChromaDB</li><li>ElevenLabs</li><li>React</li><li>Docker</li></ul>
-        <a class="link" href="https://github.com/TanujaGuduru/voice-rag-support-agent" target="_blank" rel="noopener">View code on GitHub →</a>
+        <div class="proj-actions"><button class="btn btn-sm explore" data-p="voice-rag-support-agent" type="button">▶ Run the pipeline</button><a class="link" href="https://github.com/TanujaGuduru/voice-rag-support-agent" target="_blank" rel="noopener">View code on GitHub →</a></div>
       </article>
 
       <article class="card proj" data-tags="rag bfsi">
@@ -156,7 +170,7 @@
           <li>PII masking (PAN, Aadhaar, cards), audit log, Chroma or Postgres pgvector</li>
         </ul>
         <ul class="tags"><li>RAG</li><li>Guardrails</li><li>pgvector</li><li>FastAPI</li><li>React</li></ul>
-        <a class="link" href="https://github.com/TanujaGuduru/bfsi-document-assistant" target="_blank" rel="noopener">View code on GitHub →</a>
+        <div class="proj-actions"><button class="btn btn-sm explore" data-p="bfsi-document-assistant" type="button">▶ Run the pipeline</button><a class="link" href="https://github.com/TanujaGuduru/bfsi-document-assistant" target="_blank" rel="noopener">View code on GitHub →</a></div>
       </article>
 
       <article class="card proj" data-tags="agents rag">
@@ -170,7 +184,7 @@
           <li>Code-level check that blocks invented metrics in generated bullets</li>
         </ul>
         <ul class="tags"><li>LangGraph</li><li>Multi-agent</li><li>RAG</li><li>FastAPI</li><li>React</li></ul>
-        <a class="link" href="https://github.com/TanujaGuduru/job-application-agents" target="_blank" rel="noopener">View code on GitHub →</a>
+        <div class="proj-actions"><button class="btn btn-sm explore" data-p="job-application-agents" type="button">▶ Run the pipeline</button><a class="link" href="https://github.com/TanujaGuduru/job-application-agents" target="_blank" rel="noopener">View code on GitHub →</a></div>
       </article>
 
       <article class="card proj" data-tags="rag agents">
@@ -184,7 +198,7 @@
           <li>Dashboard with accessible charts and a feedback explorer</li>
         </ul>
         <ul class="tags"><li>RAG</li><li>Text-to-filters</li><li>SQLite</li><li>LangGraph</li><li>React</li></ul>
-        <a class="link" href="https://github.com/TanujaGuduru/feedback-insights-rag" target="_blank" rel="noopener">View code on GitHub →</a>
+        <div class="proj-actions"><button class="btn btn-sm explore" data-p="feedback-insights-rag" type="button">▶ Run the pipeline</button><a class="link" href="https://github.com/TanujaGuduru/feedback-insights-rag" target="_blank" rel="noopener">View code on GitHub →</a></div>
       </article>
     </div>
 
@@ -288,8 +302,34 @@
   </div>
 </section>
 
+<!-- ============ JOB MATCH ============ -->
+<section id="match" class="section">
+  <div class="wrap">
+    <p class="eyebrow">For recruiters</p>
+    <h2>Does my profile fit your role?</h2>
+    <p class="sub">Paste a job description. Your browser checks it against my skills and shows which requirements I've already done in production or in my projects, with the evidence. Nothing is uploaded.</p>
+    <div class="match-grid">
+      <div class="card">
+        <label for="jdInput" class="sr">Job description</label>
+        <textarea id="jdInput" rows="11" placeholder="Paste the job description here…"></textarea>
+        <div class="match-actions">
+          <button class="btn btn-primary" id="jdRun" type="button">Check my fit</button>
+          <button class="chip" id="jdSample" type="button">Use a sample GenAI JD</button>
+          <button class="chip" id="jdClear" type="button">Clear</button>
+        </div>
+      </div>
+      <div class="card match-out" id="jdOut" aria-live="polite">
+        <div class="match-empty">
+          <div class="ring-wrap"><svg viewBox="0 0 120 120" class="ring"><circle cx="60" cy="60" r="52" class="ring-bg"/><circle cx="60" cy="60" r="52" class="ring-fg" id="ringFg"/></svg><div class="ring-num"><b id="ringNum">–</b><span>skill match</span></div></div>
+          <p class="muted">Matched skills, evidence and a one-click way to reach me appear here.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ CONTACT ============ -->
-<section id="contact" class="section">
+<section id="contact" class="section alt">
   <div class="wrap contact-grid">
     <div>
       <p class="eyebrow">Let's work together</p>
@@ -333,6 +373,35 @@
     <a href="#top">Back to top ↑</a>
   </div>
 </footer>
+
+
+<!-- Project pipeline modal -->
+<dialog id="pipeModal" class="modal" aria-labelledby="pipeTitle">
+  <div class="modal-head">
+    <div><p class="eyebrow" id="pipeEyebrow"></p><h3 id="pipeTitle"></h3></div>
+    <button class="icon-btn" id="pipeClose" type="button" aria-label="Close">✕</button>
+  </div>
+  <p class="muted" id="pipeQ"></p>
+  <div class="pipe" id="pipeNodes"></div>
+  <div class="pipe-detail card" id="pipeDetail"></div>
+  <div class="pipe-foot">
+    <button class="btn btn-primary btn-sm" id="pipeRun" type="button">▶ Run again</button>
+    <span class="muted small">Click any step to see what it does and why.</span>
+    <a class="link" id="pipeCode" target="_blank" rel="noopener">View code on GitHub →</a>
+  </div>
+</dialog>
+
+<!-- Command palette -->
+<dialog id="palette" class="modal palette" aria-label="Quick actions">
+  <input id="palInput" placeholder="Type a command… (projects, resume, email, theme)" autocomplete="off">
+  <ul id="palList" role="listbox"></ul>
+  <p class="muted small pal-hint">↑ ↓ to move · Enter to run · Esc to close</p>
+</dialog>
+
+<div class="fab">
+  <button class="fab-btn" id="palBtn" type="button" title="Quick actions (Ctrl+K)">⌘K</button>
+  <a class="fab-btn fab-main" href="#contact">💬 Hire me</a>
+</div>
 
 <script src="assets/app.js"></script>
 </body>
